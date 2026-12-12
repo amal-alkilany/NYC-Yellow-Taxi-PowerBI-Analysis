@@ -13,12 +13,12 @@ An end-to-end Business Intelligence and Data Visualization project analyzing the
 ![Overview Dashboard](Overview.PNG)
 
 
-3. Places Analysis Page
+2. Places Analysis Page
 
 ![Places Dashboard](Places.PNG)
 
 
-4. Executive Story & Recommendations
+3. Executive Story & Recommendations
 
 ![Story Dashboard](Story.PNG)
 
